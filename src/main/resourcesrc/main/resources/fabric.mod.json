@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "farviewlite",
+  "version": "${version}",
+  "name": "Far View Lite",
+  "description": "Menyimpan chunk di sisi client supaya pemandangan jauh tidak hilang saat server membuangnya.",
+  "authors": ["you"],
+  "environment": "client",
+  "mixins": [
+    { "config": "farview.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
